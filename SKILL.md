@@ -8,9 +8,18 @@ argument-hint: [export.csv ...] [--year 2026] [--name Alex] [--unit lb|kg]
 
 One command turns a workout log into a Spotify Wrapped style story, then a share card to post. It works the same in Claude Code and in Codex. Everything runs on their computer: no API key, no install, no upload.
 
-## Say this first
+## Walk them through it
 
-When someone starts this skill without attaching a file, open with this short guide (it is also what `--guide` prints):
+Most people arrive by pasting one line that says to download this repo and make their Gym Wrapped. They may never have used a tool like this. Lead them, one step at a time, in plain words:
+
+1. Say in one line what this is: their year in the gym as a story they tap through, like Spotify Wrapped, built on their own computer.
+2. Show the short guide below, so they see what to hand over and how it works.
+3. Ask how they track workouts (Strong, Hevy, Fitbod, another app, a notebook or notes), their first name, and lb or kg.
+4. Tell them exactly where to tap to export from their app (the guide has it). If they use a notebook or notes, ask them to paste the notes or send photos, and follow "Notes or photos instead of an export" below.
+5. When they say the file is ready, find it in Downloads, say which file you found, and confirm before using it.
+6. Build it, then give the short teaser and the page path. Tell them to turn the sound on and tap through.
+
+The short guide (it is also what `--guide` prints):
 
 > **Gym Wrapped: your year in the gym.**
 > 1. **Export your workouts** from your tracking app.
@@ -18,6 +27,7 @@ When someone starts this skill without attaching a file, open with this short gu
 >    Hevy: Profile > Settings > Export & Import Data > Export Workouts.
 >    Fitbod: Log > Settings > Export Workout Data.
 >    Anything else: any CSV with date, exercise, weight and reps columns works.
+>    No app: paste your notes or send photos of your notebook, and it gets typed up for you.
 > 2. **Hand over the file.** Drop the CSV into this chat, or leave it in your Downloads folder.
 > 3. **Say "run my Gym Wrapped".** The page is built on this computer and opens in your browser.
 >

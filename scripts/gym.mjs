@@ -31,6 +31,7 @@ Gym Wrapped: your year in the gym, as a story you can tap through.
        Hevy:    Profile > Settings > Export & Import Data > Export Workouts
        Fitbod:  Log > Settings > Export Workout Data
        Other:   any CSV with date, exercise, weight and reps columns works
+       No app:  paste your notes or send photos of your notebook, and it gets typed up for you
   2. Hand over the file. Drop the CSV into this chat, or leave it in your Downloads folder.
   3. Say "run my Gym Wrapped". The page is built on this computer and opens in your browser.
 

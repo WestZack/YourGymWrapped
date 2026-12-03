@@ -10,27 +10,34 @@ It runs on your own computer. Nothing is uploaded.
 
 Everything above is **mock data**, made up for the demo. None of it is anyone's real numbers. Open `examples/demo.html` to tap through it yourself.
 
-## What to do
+## Quick start: paste one line
 
-First, download this repo (green Code button > Download ZIP) and unzip it. Then:
+You need [Claude Code](https://claude.com/claude-code) or Codex, the versions that can run things on your computer. The regular Claude and ChatGPT chat apps cannot run it.
 
-1. **Export your workouts** from your tracking app.
-   - Strong: Profile > Settings > Export Data
-   - Hevy: Profile > Settings > Export & Import Data > Export Workouts
-   - Fitbod: Log > Settings > Export Workout Data
-   - Anything else: any CSV with date, exercise, weight and reps columns
-
-   Built and tested on Strong exports. Hevy and Fitbod are read by their column names and have not been run on a real file yet, so if yours comes out wrong, open an issue.
-   - No app? Send Claude Code or Codex your notes or photos of your gym notebook. It types them into that CSV for you, shows you, then runs it.
-2. **Hand over the file.** Open Claude Code or Codex in this folder and drop the CSV into the chat (or leave it in Downloads).
-3. **Say "run my Gym Wrapped".** The page is built on your computer and opens in your browser. Turn the sound on.
-
-## Paste this into Claude Code or Codex
+Open Claude Code or Codex and paste this:
 
 ```
-Download https://github.com/WestZack/YourGymWrapped and run my Gym Wrapped: read its SKILL.md and follow it.
-My workout export is in my Downloads folder. My name is ____.
+Download https://github.com/WestZack/YourGymWrapped and walk me through making my Gym Wrapped. Read its SKILL.md and follow it.
 ```
+
+That is all you need. It then:
+
+1. Tells you what Gym Wrapped is and shows you a short guide.
+2. Asks how you track your workouts, your first name, and pounds or kilos.
+3. Tells you exactly where to tap to export from your app.
+4. Builds your Wrapped on your computer and opens it in your browser. Turn the sound on.
+
+## Where to get your data
+
+- **Strong:** Profile > Settings > Export Data
+- **Hevy:** Profile > Settings > Export & Import Data > Export Workouts
+- **Fitbod:** Log > Settings > Export Workout Data
+- **Any other app:** any CSV with date, exercise, weight and reps columns
+- **No app:** paste your notes or send photos of your gym notebook. It types them up, shows you, then runs it.
+
+Leave the file in your Downloads folder, or drop it into the chat, and say "run my Gym Wrapped".
+
+Built and tested on Strong exports. Hevy and Fitbod are read by their column names and have not been run on a real file yet, so if yours comes out wrong, open an issue.
 
 ## Or run it yourself
 
