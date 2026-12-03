@@ -12,6 +12,8 @@ Everything above is **mock data**, made up for the demo. None of it is anyone's 
 
 ## What to do
 
+First, download this repo (green Code button > Download ZIP) and unzip it. Then:
+
 1. **Export your workouts** from your tracking app.
    - Strong: Profile > Settings > Export Data
    - Hevy: Profile > Settings > Export & Import Data > Export Workouts
