@@ -28,7 +28,7 @@ First, download this repo (green Code button > Download ZIP) and unzip it. Then:
 ## Paste this into Claude Code or Codex
 
 ```
-Download https://github.com/WestZack/gym-wrapped and run my Gym Wrapped: read its SKILL.md and follow it.
+Download https://github.com/WestZack/YourGymWrapped and run my Gym Wrapped: read its SKILL.md and follow it.
 My workout export is in my Downloads folder. My name is ____.
 ```
 
