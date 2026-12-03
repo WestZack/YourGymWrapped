@@ -19,6 +19,8 @@ First, download this repo (green Code button > Download ZIP) and unzip it. Then:
    - Hevy: Profile > Settings > Export & Import Data > Export Workouts
    - Fitbod: Log > Settings > Export Workout Data
    - Anything else: any CSV with date, exercise, weight and reps columns
+
+   Built and tested on Strong exports. Hevy and Fitbod are read by their column names and have not been run on a real file yet, so if yours comes out wrong, open an issue.
    - No app? Send Claude Code or Codex your notes or photos of your gym notebook. It types them into that CSV for you, shows you, then runs it.
 2. **Hand over the file.** Open Claude Code or Codex in this folder and drop the CSV into the chat (or leave it in Downloads).
 3. **Say "run my Gym Wrapped".** The page is built on your computer and opens in your browser. Turn the sound on.
@@ -26,8 +28,8 @@ First, download this repo (green Code button > Download ZIP) and unzip it. Then:
 ## Paste this into Claude Code or Codex
 
 ```
-Run my Gym Wrapped. Use the gym-wrapped folder: read SKILL.md and follow it.
-My workout export is attached (or in my Downloads folder). My name is ____.
+Download https://github.com/WestZack/gym-wrapped and run my Gym Wrapped: read its SKILL.md and follow it.
+My workout export is in my Downloads folder. My name is ____.
 ```
 
 ## Or run it yourself
